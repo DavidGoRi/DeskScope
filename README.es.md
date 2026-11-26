@@ -11,6 +11,7 @@
 Es una empresa ficticia con 60 días de historial. Puedes entrar como la administradora, un técnico o una empleada (elige «Español») y ver cómo cambia el mismo servicio de soporte según quién lo mire. *Read in [English](README.md).*
 
 ![Recorrido por DeskScope](docs/demo.gif)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
 
 DeskScope es la cuarta pieza de un pequeño kit de sistemas:
 - [PCScope](https://github.com/DavidGoRi/PCScope): inventario de PCs;
@@ -117,3 +118,15 @@ Hay 252 tests en Windows y Linux, con Python 3.10 y 3.13. El CI además:
 La demo en vivo la genera la propia aplicación (`tools/build_demo.py`) y se regenera cada semana.
 
 Licencia [MIT](LICENSE). Todos los nombres de la demo son ficticios.
+
+## Autor
+
+<!-- author-section -->
+Hecho por **David Gómez Rivas**, técnico de soporte IT y sistemas. **Disponible para trabajar** en soporte IT o administración de sistemas (presencial o remoto).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David_G%C3%B3mez_Rivas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) [![Email](https://img.shields.io/badge/Email-david.gm.ri%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:david.gm.ri@gmail.com) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
+
+Si este proyecto te ahorra tiempo, puedes [apoyarlo en Ko-fi](https://ko-fi.com/davidgmri). Es totalmente opcional: seguirá siendo gratis. Una ⭐ también ayuda.
+
+Más proyectos en [github.com/DavidGoRi](https://github.com/DavidGoRi).
+

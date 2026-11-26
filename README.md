@@ -7,6 +7,7 @@
 ![FastAPI + SQLite](https://img.shields.io/badge/FastAPI-SQLite-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
 
 **A lightweight IT help desk for small offices: tickets with ITIL SLAs in business hours, a knowledge base, metrics, email and Telegram, and tickets opened automatically by your inventory and network scans.**
 
@@ -223,6 +224,17 @@ src/deskscope/
   cli.py           command line
   migrations/      numbered SQL schema migrations
 ```
+
+## Author
+
+<!-- author-section -->
+Built by **David Gómez Rivas**, IT support & systems technician. **Open to work** in IT support or systems administration (on-site or remote).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David_G%C3%B3mez_Rivas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) [![Email](https://img.shields.io/badge/Email-david.gm.ri%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:david.gm.ri@gmail.com) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
+
+If this project saves you time, you can [support it on Ko-fi](https://ko-fi.com/davidgmri). It is completely optional and the project will stay free. A ⭐ helps too!
+
+More projects at [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
 ## License
 
