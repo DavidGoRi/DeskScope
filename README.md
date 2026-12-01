@@ -234,6 +234,9 @@ Built by **David Gómez Rivas**, IT support & systems technician. **Open to work
 
 If this project saves you time, you can [support it on Ko-fi](https://ko-fi.com/davidgmri). It is completely optional and the project will stay free. A ⭐ helps too!
 
+<!-- requests-section -->
+**Want something fixed or improved?** Email me at [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com?subject=%5BDeskScope%5D%20) and tell me **which repository** it is about (this one is **DeskScope**) and **the bug, change or improvement** you need.
+
 More projects at [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
 ## License
