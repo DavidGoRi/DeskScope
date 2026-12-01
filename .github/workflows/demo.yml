@@ -35,6 +35,24 @@ jobs:
       - name: Render the demo with the real application
         run: python tools/build_demo.py _site --base "/${{ github.event.repository.name }}"
 
+      - name: Add the floating Ko-fi button (live demo only)
+        shell: python
+        run: |
+          import pathlib
+          snip = pathlib.Path('.github/kofi-float.html').read_text(encoding='utf-8')
+          n = 0
+          for p in pathlib.Path('_site').rglob('*.html'):
+              t = p.read_text(encoding='utf-8')
+              if 'kofi-float' in t:
+                  continue
+              i = t.lower().rfind('</body>')
+              if i < 0:
+                  i = t.lower().rfind('</html>')
+              t = t + snip if i < 0 else t[:i] + snip + t[i:]
+              p.write_text(t, encoding='utf-8')
+              n += 1
+          print(f'Ko-fi button added to {n} pages')
+
       - uses: actions/configure-pages@v6
 
       - uses: actions/upload-pages-artifact@v5
